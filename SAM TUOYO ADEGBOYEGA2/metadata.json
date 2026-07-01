@@ -1,0 +1,6 @@
+{
+  "name": "Student Portfolio & Academic Planner",
+  "description": "A responsive student portfolio showcasing achievements, projects, and an interactive academic planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
